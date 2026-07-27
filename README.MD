@@ -1,4 +1,8 @@
-## CodeSCI - A lightweight Code Property Graph Generator
+## CodeSCI
+
+![](./assets/banner.png)
+
+**A lightweight Code Property Graph Generator**
 
 Program analysis commonly relies on tools such as [Joern](https://github.com/joernio/joern) and [CodeQL](https://codeql.github.com/) to generate Code Property Graphs (CPGs). However, these tools are often heavyweight and require complex configurations, making them less user-friendly. In particular, they are difficult to scale for processing large-scale datasets in software engineering and machine learning research. 
 
