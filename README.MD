@@ -1,5 +1,3 @@
-## CodeSCI
-
 ![](./assets/banner.png)
 
 **A lightweight Code Property Graph Generator**
