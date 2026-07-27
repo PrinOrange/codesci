@@ -1,4 +1,4 @@
-![](./assets/banner.png)
+<img src="./assets/banner.png" style="width:100%" />
 
 **A lightweight Code Property Graph Generator**
 
