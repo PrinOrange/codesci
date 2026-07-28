@@ -50,12 +50,12 @@ sourceCode = """
 int main() {
   int a[] = {5,2,8,1,9}, n = 5;
   for (int i = 0; i < n-1; i++)
-      for (int j = 0; j < n-1-i; j++)
-          if (a[j] > a[j+1]) {
-              int t = a[j];
-              a[j] = a[j+1];
-              a[j+1] = t;
-          }
+    for (int j = 0; j < n-1-i; j++)
+      if (a[j] > a[j+1]) {
+        int t = a[j];
+        a[j] = a[j+1];
+        a[j+1] = t;
+      }
   for (int i = 0; i < n; i++) printf("%d ", [i]);
   return 0;
 }
@@ -66,9 +66,15 @@ cfg = toCFG(code=sourceCode, language="c") # control flow graph
 dfg = toDFG(code=sourceCode, language="c") # data flow graph
 ```
 
+Advanced usages and conceptions, please refer to the [library document](https://github.com/PrinOrange/codesci/wiki).
+
 ## Contribution
 
 Contributions are always welcome! We appreciate constructive contributions of all kinds, such as adding support for new programming languages, implementing additional graph types, or improving existing features.
+
+## Recommended Works
+
++ Yaqin Zhou, Shangqing Liu, Jingkai Siow, Xiaoning Du, & Yang Liu. (2019). Devign: Effective Vulnerability Identification by Learning Comprehensive Program Semantics via Graph Neural Networks. [Arxiv](https://arxiv.org/abs/1909.03496), [Code](https://github.com/epicosy/devign)
 
 ## License
 
