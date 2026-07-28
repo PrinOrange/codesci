@@ -33,7 +33,7 @@ In addition, CodeSCI focuses solely on syntactic parsing. It can process any syn
 
 ### Usage
 
-CodeSCI is designed as a lightweight program analysis library that exposes a programming API for integration into downstream applications.
+CodeSCI is designed as a lightweight program analysis library that exposes a programming API for integration into downstream applications. It requires `Python>=3.11` environment.
 
 Install the CodeSCI,
 
